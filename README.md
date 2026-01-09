@@ -7,7 +7,7 @@ This project demonstrates a production-grade **End-to-End Real-Time Data Pipelin
 ## Project Overview
 The goal was to build a robust system capable of handling live financial data. Using **Apache Kafka** as the message broker and **Apache Spark Structured Streaming** as the processing engine, the pipeline detects price anomalies in real-time and persists data in **Parquet** format for downstream analytics.
 
-## 🏗️ System Architecture
+## System Architecture
 The pipeline follows a modern **Stream Processing Architecture**:
 
 1.  **Data Source:** Live market data (AAPL) fetched via `yfinance`.
